@@ -6,3 +6,9 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Terraform local files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
